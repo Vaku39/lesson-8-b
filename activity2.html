@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+     <title>CSS Transform Activity</title>
+
+     <style>
+         .box{
+             width: 100px;
+             height: 100px;
+             background-color: brown;
+             border-radius: 10px;
+
+             animation-name:bounce ;
+             animation-duration: 2s;
+             animation-iteration-count: infinite;
+         }
+
+         @keyframes bounce {
+              0%{
+                transform: translateX(0) scale(1) rotate(0deg);
+              }
+
+              50%{
+                transform: translateX(300px) scale(2) rotate(180deg);
+              }
+
+              100%{
+                  transform: translateX(0) scale(1) rotate(0deg);
+              }
+
+         }
+     </style>
+</head>
+
+<body>
+    <div class="box"></div>
+</body>
+
+
+</html>
